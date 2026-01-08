@@ -6,6 +6,7 @@ import { ReportFoundItem } from './components/ReportFoundItem';
 import { ReportLostItem } from './components/ReportLostItem';
 import { Matches } from './components/Matches';
 import { HalakhaGuide } from './components/HalakhaGuide';
+import { InstallPWA } from './components/InstallPWA';
 
 function AppContent() {
   const { user, loading } = useAuth();
@@ -60,6 +61,8 @@ function AppContent() {
       {showMatches && <Matches onClose={() => setShowMatches(false)} />}
 
       {showGuide && <HalakhaGuide onClose={() => setShowGuide(false)} />}
+
+      <InstallPWA />
     </>
   );
 }
